@@ -1,5 +1,5 @@
 
-### after
+## after
 
 The `after()` function inserts the specified `element` after the specified `target`.
 
@@ -9,6 +9,7 @@ Category: dom
 __.dom.after(element, target);
 ```
 
+
 #### Parameters
 
 *   `element` **[Element](https://developer.mozilla.org/docs/Web/API/Element)** 
@@ -16,7 +17,7 @@ __.dom.after(element, target);
 
 Returns **[Element](https://developer.mozilla.org/docs/Web/API/Element)** 
 
-### append
+## append
 
 The `append()` function inserts the specified `element` at the end of the specified `target`.
 
@@ -33,7 +34,7 @@ __.dom.after(element, target);
 
 Returns **[Element](https://developer.mozilla.org/docs/Web/API/Element)** 
 
-### before
+## before
 
 The `before()` function inserts the specified `element` in front of (before) the specified `target`.
 
