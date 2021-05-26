@@ -116,8 +116,6 @@ Returns **[Element](https://developer.mozilla.org/docs/Web/API/Element)**
 
 The `index()` function returns the index position of the specified `element` relative to the element siblings.
 
-Category: dom
-
 ```js
 __.dom.index(element);
 ```
@@ -133,8 +131,6 @@ Returns **[number](https://developer.mozilla.org/docs/Web/JavaScript/Reference/G
 ## empty
 
 The `empty()` function removes all child nodes and content from the specified `element`.
-
-Category: dom
 
 ```js
 __.dom.empty(element);
