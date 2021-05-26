@@ -15,7 +15,7 @@ __.dom.after(element, target);
 Returns **[Element](https://developer.mozilla.org/docs/Web/API/Element)** 
 <br>
 <br>
-<br>
+
 ## append
 
 The `append()` function inserts the specified `element` at the end of the specified `target`.
@@ -32,7 +32,7 @@ __.dom.after(element, target);
 Returns **[Element](https://developer.mozilla.org/docs/Web/API/Element)** 
 <br>
 <br>
-<br>
+
 ## before
 
 The `before()` function inserts the specified `element` in front of (before) the specified `target`.
@@ -49,7 +49,7 @@ __.dom.before(element, target);
 Returns **[Element](https://developer.mozilla.org/docs/Web/API/Element)** 
 <br>
 <br>
-<br>
+
 ## children
 
 The `children()` function returns all direct children of the specified `element`. Optional a `selector` can be added to narrow down your returned results.
@@ -66,7 +66,7 @@ __.dom.children(element, selector);
 Returns **[array](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Array)** 
 <br>
 <br>
-<br>
+
 ## clone
 
 The `clone()` function makes a copy of the specified `element`, including child nodes, text and attributes.
@@ -82,7 +82,7 @@ __.dom.clone(element);
 Returns **[Element](https://developer.mozilla.org/docs/Web/API/Element)** 
 <br>
 <br>
-<br>
+
 ## contains
 
 #### Parameters
@@ -93,7 +93,7 @@ Returns **[Element](https://developer.mozilla.org/docs/Web/API/Element)**
 Returns **[boolean](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Boolean)** 
 <br>
 <br>
-<br>
+
 ## create
 
 The `create()` function creates the HTML element specified by the `tag`. Optional `attributes` and `text` can be added.
@@ -111,7 +111,7 @@ __.dom.create(tag, attributes, text);
 Returns **[Element](https://developer.mozilla.org/docs/Web/API/Element)** 
 <br>
 <br>
-<br>
+
 ## index
 
 The `index()` function returns the index position of the specified `element` relative to the element siblings.
@@ -127,7 +127,7 @@ __.dom.index(element);
 Returns **[number](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Number)** 
 <br>
 <br>
-<br>
+
 ## empty
 
 The `empty()` function removes all child nodes and content from the specified `element`.
@@ -141,7 +141,7 @@ __.dom.empty(element);
 *   `element` **[Element](https://developer.mozilla.org/docs/Web/API/Element)** 
 <br>
 <br>
-<br>
+
 ## find
 
 The `find()` function allow you to select and manipulate HTML elements. Optional element to start your search on, by default it uses the entire document.
@@ -160,7 +160,7 @@ __.dom.find(selector, element);
 Returns **[array](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Array)** 
 <br>
 <br>
-<br>
+
 ## findOne
 
 The `findOne()` function is similar to `find()` but will only return a single element. Optional element to start your search on, by default it uses the entire document.
@@ -179,7 +179,7 @@ __.dom.findOne(selector, element);
 Returns **[Element](https://developer.mozilla.org/docs/Web/API/Element)** 
 <br>
 <br>
-<br>
+
 ## next
 
 The `next()` function returns the next sibling element of the specified `element`. Optionally a `selector` can be added to be more specific.
@@ -198,7 +198,7 @@ __.dom.next(element, selector);
 Returns **[Element](https://developer.mozilla.org/docs/Web/API/Element)** 
 <br>
 <br>
-<br>
+
 ## parents
 
 The `parents()` function returns all ancestor elements of the specified `element`. Optionally add a `selector` to match elements against.
@@ -217,7 +217,7 @@ __.dom.parents(element, selector);
 Returns **[array](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Array)** 
 <br>
 <br>
-<br>
+
 ## prepend
 
 The `prepend()` function inserts the specified `element` at the beginning of the specified `target`.
@@ -234,7 +234,7 @@ __.dom.prepend(element, target);
 Returns **[Element](https://developer.mozilla.org/docs/Web/API/Element)** 
 <br>
 <br>
-<br>
+
 ## prev
 
 The `prev()` function returns the previous sibling element of the specified `element`.  Optionally a `selector` can be added to be more specific.
@@ -253,7 +253,7 @@ __.dom.prev(element, selector);
 Returns **[Element](https://developer.mozilla.org/docs/Web/API/Element)** 
 <br>
 <br>
-<br>
+
 ## remove
 
 The `remove()` function removes the specified `element` and its child elements.
@@ -267,7 +267,7 @@ __.dom.remove(element);
 *   `element` **[Element](https://developer.mozilla.org/docs/Web/API/Element)** 
 <br>
 <br>
-<br>
+
 ## siblings
 
 The `siblings()` function returns all sibling elements of the specified `element`.
