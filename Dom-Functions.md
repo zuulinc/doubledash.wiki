@@ -3,12 +3,9 @@
 
 The `after()` function inserts the specified `element` after the specified `target`.
 
-Category: dom
-
 ```js
 __.dom.after(element, target);
 ```
-
 
 #### Parameters
 
@@ -16,7 +13,9 @@ __.dom.after(element, target);
 *   `target` **[Element](https://developer.mozilla.org/docs/Web/API/Element)** 
 
 Returns **[Element](https://developer.mozilla.org/docs/Web/API/Element)** 
-
+\
+\
+\
 ## append
 
 The `append()` function inserts the specified `element` at the end of the specified `target`.
